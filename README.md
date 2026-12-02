@@ -7,7 +7,7 @@ This repository contains my completed capstone notebook for DS-201 (Learning Obj
 
 ## Notebook
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME/blob/main/Capstone_4_DS201.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/leeyuboop/DS201-ML-Capstone/blob/main/Capstone_4_DS201.ipynb)
 
 ## Video Explanation
 
