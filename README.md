@@ -11,4 +11,4 @@ This repository contains my completed capstone notebook for DS-201 (Learning Obj
 
 ## Video Explanation
 
-[Watch my video tutorial on YouTube]([https://youtu.be/YOUR_VIDEO_ID](https://youtu.be/mSP-uYC_MZw))
+[Watch my video tutorial on YouTube](https://youtu.be/mSP-uYC_MZw)
